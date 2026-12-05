@@ -1308,3 +1308,52 @@ ul { list-style: none; }
   .section-title { font-size: 1.5rem; }
   .cancel-table td { padding: 8px 10px; font-size: 0.8rem; }
 }
+
+/* ============================================================
+   BLOG（2026-12-03 追加：旧ブログ移行用）
+   ============================================================ */
+.blog-main { padding: 136px 0 96px; }
+.blog-back { display: inline-block; margin-bottom: 22px; color: var(--blue-dk); font-weight: 600; font-size: 0.92rem; }
+.blog-back:hover { text-decoration: underline; }
+.blog-back-bottom { margin: 26px 0 0; }
+.blog-list { display: flex; flex-direction: column; gap: 16px; }
+.blog-card { background: var(--white); border-radius: var(--radius); box-shadow: var(--shadow-xs); padding: 22px 26px; transition: box-shadow 0.3s ease, transform 0.3s ease; }
+.blog-card:hover { box-shadow: var(--shadow-sm); transform: translateY(-2px); }
+.blog-date { font-family: var(--font-display); font-size: 0.8rem; font-weight: 600; letter-spacing: 0.08em; color: var(--text-lt); }
+.blog-card-title { font-size: 1.1rem; font-weight: 700; line-height: 1.55; margin: 4px 0 8px; }
+.blog-card-title a:hover { color: var(--blue-dk); }
+.blog-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.blog-tag { background: var(--blue-lt); color: var(--blue-dk); font-size: 0.72rem; font-weight: 500; padding: 2px 10px; border-radius: 999px; }
+.blog-section-heading { font-size: 1.35rem; font-weight: 800; letter-spacing: 0.03em; color: var(--text); margin: 44px 0 18px; padding-left: 14px; border-left: 4px solid var(--blue); }
+.blog-section-heading:first-of-type { margin-top: 8px; }
+.blog-archive-note { color: var(--text-lt); font-size: 0.92rem; margin: -6px 0 18px; }
+.blog-archive-month { background: var(--white); border-radius: var(--radius); box-shadow: var(--shadow-xs); margin-bottom: 12px; overflow: hidden; }
+.blog-archive-month summary { cursor: pointer; list-style: none; display: flex; align-items: center; gap: 12px; padding: 16px 22px; font-weight: 700; font-size: 1.02rem; transition: background 0.25s ease; }
+.blog-archive-month summary::-webkit-details-marker { display: none; }
+.blog-archive-month summary:hover { background: var(--blue-xlt); }
+.blog-archive-month summary::after { content: ""; margin-left: auto; width: 9px; height: 9px; border-right: 2px solid var(--blue-dk); border-bottom: 2px solid var(--blue-dk); transform: rotate(45deg); transition: transform 0.3s ease; flex-shrink: 0; }
+.blog-archive-month[open ] summary::after { transform: rotate(225deg); }
+.blog-archive-count { background: var(--blue-lt); color: var(--blue-dk); font-size: 0.74rem; font-weight: 600; padding: 2px 10px; border-radius: 999px; }
+.blog-archive-list { border-top: 1px solid rgba(74,171,219,.12); padding: 8px 10px; }
+.blog-row { display: flex; align-items: baseline; gap: 14px; padding: 9px 12px; border-radius: var(--radius-sm); transition: background 0.2s ease; }
+.blog-row:hover { background: var(--blue-xlt); }
+.blog-row-date { font-family: var(--font-display); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.05em; color: var(--text-lt); white-space: nowrap; }
+.blog-row a { font-weight: 600; font-size: 0.96rem; line-height: 1.55; }
+.blog-row a:hover { color: var(--blue-dk); }
+@media (max-width: 640px) { .blog-row { flex-direction: column; gap: 1px; } }
+.blog-article { max-width: 780px; margin: 0 auto; background: var(--white); border-radius: var(--radius-lg); box-shadow: var(--shadow-xs); padding: 44px 42px; }
+.blog-article h1 { font-size: clamp(1.35rem, 3vw, 1.85rem); font-weight: 700; line-height: 1.45; margin: 6px 0 14px; }
+.blog-article .blog-tags { margin-bottom: 26px; }
+.blog-article-body p { margin-bottom: 1.3em; line-height: 1.9; }
+.blog-article-body p:last-child { margin-bottom: 0; }
+.blog-teaser-list { max-width: 780px; margin: 0 auto 34px; display: flex; flex-direction: column; gap: 12px; }
+.blog-teaser-item { background: var(--white); border-radius: var(--radius); box-shadow: var(--shadow-xs); padding: 16px 22px; display: flex; align-items: baseline; gap: 16px; }
+.blog-teaser-item a { font-weight: 600; line-height: 1.55; }
+.blog-teaser-item a:hover { color: var(--blue-dk); }
+.blog-teaser-item .blog-date { flex-shrink: 0; }
+@media (max-width: 640px) {
+  .blog-main { padding: 112px 0 72px; }
+  .blog-article { padding: 30px 22px; }
+  .blog-card { padding: 18px 20px; }
+  .blog-teaser-item { flex-direction: column; gap: 2px; }
+}
