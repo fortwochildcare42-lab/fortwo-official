@@ -1,0 +1,252 @@
+/* ============================================================
+   FOR TWO — home.css (トップページ専用の追加デザイン)
+   方針: ブランドの世界観はそのままに、スクロールに連動した
+   上質で静かなアニメーションで「見ていて飽きない」体験を作る。
+   style.css の後に読み込まれる。ブログ記事ページには影響しない。
+   ============================================================ */
+
+:root {
+  --ease-out: cubic-bezier(.22, 1, .36, 1);
+}
+
+/* ---------- スクロール進捗バー ---------- */
+.scroll-progress {
+  position: fixed; top: 0; left: 0; z-index: 1200;
+  width: 100%; height: 3px;
+  background: linear-gradient(90deg, var(--blue), var(--peach));
+  transform-origin: 0 50%;
+  transform: scaleX(0);
+}
+
+/* ---------- セクション共通 ---------- */
+body.home { counter-reset: secnum; }
+body.home .section {
+  counter-increment: secnum;
+  position: relative;
+}
+
+/* 私たちについて：写真をスクロールに追随させて右下の空白をなくす */
+@media (min-width: 901px) {
+  body.home .about-visual {
+    position: sticky;
+    top: 108px;
+    align-self: start;
+  }
+}
+@media (min-width: 901px) {
+  body.home .section { padding: 112px 0; }
+}
+body.home .section .container { position: relative; z-index: 1; }
+
+/* 背景に薄く浮かぶセクション番号 */
+body.home .section::before {
+  content: counter(secnum, decimal-leading-zero);
+  position: absolute; top: 34px; right: 3.5%;
+  font-family: var(--font-display);
+  font-size: clamp(5rem, 11vw, 8.5rem);
+  font-weight: 800; line-height: 1;
+  color: rgba(74, 171, 219, .055);
+  pointer-events: none;
+  user-select: none;
+}
+
+/* ラベル（両端の細いライン） */
+body.home .section-eyebrow { color: var(--blue-dk); }
+body.home .section-eyebrow::before {
+  content: ""; display: inline-block;
+  width: 34px; height: 1.5px;
+  background: var(--blue);
+  vertical-align: middle;
+  margin-right: 14px;
+}
+body.home .section-eyebrow.text-center::after {
+  content: ""; display: inline-block;
+  width: 34px; height: 1.5px;
+  background: var(--blue);
+  vertical-align: middle;
+  margin-left: 14px;
+}
+
+/* 見出し */
+body.home .section-title {
+  font-weight: 800;
+  font-size: clamp(1.95rem, 4vw, 2.85rem);
+  letter-spacing: .03em;
+  line-height: 1.4;
+  position: relative;
+}
+body.home .section-title::after {
+  content: ""; display: block;
+  width: 56px; height: 3px; border-radius: 2px;
+  margin-top: 16px;
+  background: linear-gradient(90deg, var(--blue), var(--peach));
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 1s var(--ease-out) .25s;
+}
+body.home .section-title.text-center::after {
+  margin-left: auto; margin-right: auto;
+  transform-origin: center;
+}
+body.home .section-title.in::after { transform: scaleX(1); }
+
+body.home .section-lead.text-center {
+  max-width: 660px;
+  margin-left: auto; margin-right: auto;
+}
+
+/* ---------- ヒーロー ---------- */
+@keyframes hero-rise {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+body.home .hero-eyebrow,
+body.home .hero-cert-badge,
+body.home .hero-headline,
+body.home .hero-sub,
+body.home .hero-trust,
+body.home .hero-btns {
+  animation: hero-rise 1s var(--ease-out) both;
+}
+body.home .hero-eyebrow    { animation-delay: .05s; }
+body.home .hero-cert-badge { animation-delay: .18s; }
+body.home .hero-headline   { animation-delay: .3s; }
+body.home .hero-sub        { animation-delay: .48s; }
+body.home .hero-trust      { animation-delay: .62s; }
+body.home .hero-btns       { animation-delay: .76s; }
+
+body.home .hero-headline {
+  font-weight: 800;
+  font-size: clamp(2.35rem, 5.2vw, 3.65rem);
+  line-height: 1.38;
+  letter-spacing: .02em;
+}
+body.home .hero-headline .em-peach {
+  font-style: normal;
+  color: #fff;
+  background: linear-gradient(transparent 84%, var(--peach) 84%, var(--peach) 97%, transparent 97%);
+  padding: 0 .06em;
+}
+body.home .hero-circle-wrap {
+  animation: hero-visual 1.4s var(--ease-out) .25s both;
+}
+/* transform は使わず scale プロパティで出す（ベースの translateY(-50%) を壊さないため） */
+@keyframes hero-visual {
+  from { opacity: 0; scale: .965; }
+  to   { opacity: 1; scale: 1; }
+}
+
+/* ヒーローの丸を大きく・中心をそろえる（PC） */
+@media (min-width: 901px) {
+  body.home .hero-circle-wrap { width: min(560px, 96%); right: -40px; }
+  body.home .hero-ring-1 { width: 640px; height: 640px; right: -80px; }
+  body.home .hero-ring-2 { width: 780px; height: 780px; right: -150px; }
+  body.home .hero-ring-3 { width: 940px; height: 940px; right: -230px; }
+}
+/* スマホでも少し大きく */
+@media (max-width: 900px) {
+  body.home .hero-panel-visual { height: 368px; }
+  body.home .hero-circle-wrap { width: min(304px, 82vw); }
+}
+
+/* ---------- スクロール出現（.fade-in のバリエーション） ---------- */
+body.home .fade-in {
+  transition: opacity .9s ease, transform .9s var(--ease-out);
+}
+body.home .rv-left  { transform: translateX(-46px); }
+body.home .rv-right { transform: translateX(46px); }
+body.home .rv-up    { transform: translateY(36px); }
+body.home .rv-left.visible,
+body.home .rv-right.visible,
+body.home .rv-up.visible { transform: none; }
+
+/* ---------- スクロール出現（home.js が観測する要素） ---------- */
+body.home .anim {
+  opacity: 0;
+  transition: opacity .9s ease, transform .9s var(--ease-out);
+}
+body.home .anim-l { transform: translateX(-42px); }
+body.home .anim-r { transform: translateX(42px); }
+body.home .anim-u { transform: translateY(32px); }
+body.home .anim.in { opacity: 1; transform: none; }
+
+/* 画像の幕が上がるような出現 */
+body.home .anim-img {
+  clip-path: inset(0 0 100% 0);
+  transition: clip-path 1.1s var(--ease-out);
+}
+body.home .anim-img.in { clip-path: inset(0 0 0% 0); }
+body.home .anim-img img {
+  transform: scale(1.1);
+  transition: transform 1.4s var(--ease-out);
+}
+body.home .anim-img.in img { transform: scale(1); }
+/* パララックス用（JSが transform を上書きするため transition は切る） */
+body.home .anim-img img.about-img { transition: none; will-change: transform; }
+
+/* ---------- サービスカード ---------- */
+body.home .service-card {
+  position: relative;
+  transition: transform .45s var(--ease-out), box-shadow .45s ease;
+}
+body.home .service-card::before {
+  content: ""; position: absolute;
+  top: 0; left: 0; right: 0; height: 3px;
+  background: linear-gradient(90deg, var(--blue), var(--peach));
+  transform: scaleX(0); transform-origin: left;
+  transition: transform .55s var(--ease-out);
+}
+body.home .service-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-md); }
+body.home .service-card:hover::before { transform: scaleX(1); }
+body.home .service-card--featured::before { transform: scaleX(1); }
+body.home .service-card .card-icon { transition: transform .45s var(--ease-out); }
+body.home .service-card:hover .card-icon { transform: translateY(-4px); }
+
+/* ---------- ご利用の流れ ---------- */
+body.home .flow-item .step-circle {
+  transition: transform .7s var(--ease-out), opacity .7s ease;
+}
+body.home .flow-item:not(.visible) .step-circle { transform: scale(.55); opacity: .35; }
+body.home .flow-item .step-line {
+  transform-origin: top center;
+  transition: transform 1s var(--ease-out) .3s;
+}
+body.home .flow-item:not(.visible) .step-line { transform: scaleY(0); }
+
+/* ---------- スタッフ ---------- */
+body.home .staff-avatar { overflow: hidden; }
+body.home .staff-photo { transition: transform .8s var(--ease-out); }
+body.home .staff-card:hover .staff-photo { transform: scale(1.05); }
+
+/* ---------- ご利用案内・FAQ ---------- */
+body.home .overview-item { transition: transform .45s var(--ease-out), box-shadow .45s ease; }
+body.home .overview-item:hover { transform: translateY(-6px); box-shadow: var(--shadow); }
+body.home .faq-item { transition: transform .4s var(--ease-out), border-color .4s ease, box-shadow .4s ease; }
+body.home .faq-item:hover { transform: translateY(-4px); border-color: rgba(74,171,219,.45); box-shadow: var(--shadow-sm); }
+body.home .accordion-btn { transition: background .3s ease; }
+body.home .accordion-btn:hover { background: var(--peach-lt); }
+
+/* ---------- ブログティーザー ---------- */
+body.home .blog-teaser-item a { font-weight: 700; transition: color .3s ease; }
+body.home .blog-teaser-item a:hover { color: var(--blue-dk); }
+body.home .blog-date {
+  background: var(--blue-lt); color: var(--blue-dk);
+  font-weight: 700; font-size: .8rem;
+  padding: 3px 12px; border-radius: 999px;
+  white-space: nowrap;
+}
+
+/* ---------- ボタン ---------- */
+body.home .btn { transition: transform .3s ease, box-shadow .3s ease; }
+body.home .btn:hover { transform: translateY(-2px); }
+body.home .btn:active { transform: translateY(0) scale(.98); }
+
+/* ---------- 動きを減らす設定への配慮 ---------- */
+@media (prefers-reduced-motion: reduce) {
+  body.home .anim, body.home .anim-img { opacity: 1 !important; transform: none !important; clip-path: none !important; }
+  body.home .anim-img img { transform: none !important; }
+  body.home .hero-eyebrow, body.home .hero-cert-badge, body.home .hero-headline,
+  body.home .hero-sub, body.home .hero-trust, body.home .hero-btns,
+  body.home .hero-circle-wrap { animation: none !important; }
+  body.home .section-title::after { transform: scaleX(1) !important; transition: none !important; }
+}
