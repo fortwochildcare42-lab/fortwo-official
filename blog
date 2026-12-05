@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ブログ｜For Two（フォートゥー）｜三重県朝日町の訪問型保育・英語レッスン</title>
+  <meta name="description" content="For Twoのブログ。子育てや英語学習に役立つ記事、レッスンの様子、けん先生の考えを更新しています。">
+  <meta property="og:title" content="ブログ｜For Two（フォートゥー）｜三重県朝日町の訪問型保育・英語レッスン">
+  <meta property="og:description" content="For Twoのブログ。子育てや英語学習に役立つ記事、レッスンの様子、けん先生の考えを更新しています。">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ja_JP">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Noto+Sans+JP:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== NAV ========== -->
+    <nav class="nav" id="nav" role="navigation" aria-label="メインナビゲーション">
+      <div class="nav-inner">
+        <a href="index.html" class="nav-logo" aria-label="For Two トップへ">
+          <img src="images/logo.png" alt="For Two" class="nav-logo-img"
+               onerror="this.style.display='none';this.nextElementSibling.style.display='inline-flex'">
+          <span class="nav-logo-text" style="display:none">For <span>Two</span></span>
+        </a>
+        <button class="nav-hamburger" id="hamburger" aria-label="メニューを開く" aria-expanded="false" aria-controls="nav-links">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="nav-links" role="list">
+          <li><a href="index.html#about">私たちについて</a></li>
+          <li><a href="index.html#services">サービス</a></li>
+          <li><a href="index.html#daily">プログラム</a></li>
+          <li><a href="index.html#overview">ご利用案内</a></li>
+          <li><a href="index.html#flow">ご利用の流れ</a></li>
+          <li><a href="index.html#staff">スタッフ</a></li>
+          <li><a href="index.html#instagram">Instagram</a></li>
+          <li><a href="index.html#faq">よくある質問</a></li>
+          <li><a href="blog.html">ブログ</a></li>
+          <li><a href="https://lin.ee/XgWCveZ" target="_blank" rel="noopener noreferrer" class="nav-cta">LINEで相談</a></li>
+        </ul>
+      </div>
+    </nav>
+
+  <main class="blog-main">
+    <div class="container">
+      <span class="section-eyebrow">Blog</span>
+      <h1 class="section-title">ブログ</h1>
+      <p class="section-lead">子育てや英語学習に役立つ記事、レッスンの様子、けん先生の考えを更新しています。（全216記事）</p>
+      <h2 class="blog-section-heading">最新の記事</h2>
+        <ul class="blog-list blog-list--featured">
+        <li class="blog-card fade-in">
+          <p class="blog-date">2026年12月4日</p>
+          <h3 class="blog-card-title"><a href="blog/2026-12-04_20261204.html">『Merry Christmas!』が自然に出た日</a></h3>
+          <div class="blog-tags"><span class="blog-tag">レッスンの様子</span><span class="blog-tag">クリスマス</span><span class="blog-tag">英語レッスン</span></div>
+        </li>
+        <li class="blog-card fade-in">
+          <p class="blog-date">2026年12月3日</p>
+          <h3 class="blog-card-title"><a href="blog/2026-12-03_20261203.html">冬休みの英語どうする？Zoomで話す習慣づくり</a></h3>
+          <div class="blog-tags"><span class="blog-tag">Zoomレッスン</span><span class="blog-tag">冬休み</span><span class="blog-tag">サービス解説</span></div>
+        </li>
+        <li class="blog-card fade-in">
+          <p class="blog-date">2026年12月2日</p>
+          <h3 class="blog-card-title"><a href="blog/2026-12-02_6806164.html">留学先で友達を作る方法。ぼくの場合はバスケでした</a></h3>
+          <div class="blog-tags"><span class="blog-tag">英語レッスン</span><span class="blog-tag">けん先生</span><span class="blog-tag">留学</span></div>
+        </li>
+        </ul>
+        <h2 class="blog-section-heading">過去の記事（月別アーカイブ）</h2>
+        <p class="blog-archive-note">月を選ぶと、その月の記事が開きます。</p>
+        <details class="blog-archive-month">
+        <summary>2026年12月<span class="blog-archive-count">1記事</span></summary>
+        <ul class="blog-archive-list">
+        <li class="blog-row"><span class="blog-row-date">2026年12月1日</span><a href="blog/2026-12-01_6800707.html">おうちでクリスマス！サンタさんごっこで英語あそび</a></li>
+        </ul>
+        </details>
+        <details class="blog-archive-month">
+        <summary>2026年11月<span class="blog-archive-count">24記事</span></summary>
+        <ul class="blog-archive-list">
+        <li class="blog-row"><span class="blog-row-date">2026年11月30日</span><a href="blog/2026-11-30_6796041.html">インフルエンザの季節も安心！朝日町の訪問保育</a></li>
+        <li class="blog-row"><span class="blog-row-date">2026年11月29日</span><a href="blog/2026-11-29_6789104.html">11月もあと少し！12月はクリスマス英語であそぼう</a></li>
+        <li class="blog-row"><span class="blog-row-date">2026年11月28日</span><a href="blog/2026-11-28_6785839.html">土曜の親子時間はお店屋さんごっこで英語あそび！</a></li>
+        <li class="blog-row"><span class="blog-row-date">2026年11月27日</span><a href="blog/2026-11-27_6782947.html">『もう一回！』が英語で言えた日。レッスンの小さな成長</a></li>
+        <li class="blog-row"><span class="blog-row-date">2026年11月26日</span><a href="blog/2026-11-26_6778172.html">訪問レッスンとZoomレッスン、わが子に合うのはどっち？</a></li>
+        <li class="blog-row"><span class="blog-row-date">2026年11月25日</span><a href="blog/2026-11-25_6773228.html">英語が話せなかった。オーストラリアの保育園で学んだこと</a></li>
+        <li class="blog-row"><span class="blog-row-date">2026年11月24日</span><a href="blog/2026-11-24_6767761.html">寒い日はおうちでジャンプ！英語で数えて遊ぼう</a></li>
+        <li class="blog-row"><span class="blog-row-date">2026年11月23日</span><a href="blog/2026-11-23_6762956.html">朝日町・四日市で安心！冬の感染症シーズンの訪問保育</a></li>
+        <li class="blog-row"><span class="blog-row-date">2026年11月22日</span><a href="blog/2026-11-22_6759696.html">冬の朝は『It&#x27;s cold!』あったか英語あそび</a></li>
+        <li class="blog-row"><span class="blog-row-date">2026年11月21日</span><a href="blog/2026-11-21_6756430.html">週末のおうち宝探し！英語で“Find it!”</a></li>
+        <li class="blog-row"><span class="blog-row-date">2026年11月20日</span><a href="blog/2026-11-20_6753681.html">朝日町の英語レッスンで「I like it!」が言えた日</a></li>
+        <li class="blog-row"><span class="blog-row-date">2026年11月19日</span><a href="blog/2026-11-19_6748032.html">初めての方へ。For Twoご利用の流れと料金</a></li>
+        <li class="blog-row"><span class="blog-row-date">2026年11月18日</span><a href="blog/2026-11-18_6743090.html">英語がつないだ、東京での小さな出会い</a></li>
+        <li class="blog-row"><span class="blog-row-date">2026年11月17日</span><a href="blog/2026-11-17_6737368.html">おうちでボール遊び！英語でキャッチ＆スローを楽しもう</a></li>
+        <li class="blog-row"><span class="blog-row-date">2026年11月16日</span><a href="blog/2026-11-16_6730137.html">年末年始の預かりどうする？朝日町ベビーシッター</a></li>
+        <li class="blog-row"><span class="blog-row-date">2026年11月15日</span><a href="blog/2026-11-15_6723373.html">七五三のあとは、クリスマス英語あそびを楽しもう</a></li>
+        <li class="blog-row"><span class="blog-row-date">2026年11月14日</span><a href="blog/2026-11-14_6720095.html">週末のお散歩が英語タイムに！親子で楽しむ声かけ</a></li>
+        <li class="blog-row"><span class="blog-row-date">2026年11月13日</span><a href="blog/2026-11-13_6717319.html">『My turn!』が言えた日。英語レッスンの小さな成長記録</a></li>
+        <li class="blog-row"><span class="blog-row-date">2026年11月12日</span><a href="blog/2026-11-12_6712644.html">中学英語でつまずいたら。小集団Zoom、始めます</a></li>
+        <li class="blog-row"><span class="blog-row-date">2026年11月11日</span><a href="blog/2026-11-11_6705928.html">集団だけが正解じゃない。1対1の英語レッスン</a></li>
+        <li class="blog-row"><span class="blog-row-date">2026年11月10日</span><a href="blog/2026-11-10_6700414.html">寒い日もおうちで親子で！英語で体を動かす運動あそび3つ</a></li>
+        <li class="blog-row"><span class="blog-row-date">2026年11月9日</span><a href="blog/2026-11-09_6695163.html">寒い季節の朝日町、訪問保育で風邪シーズンも安心</a></li>
+        <li class="blog-row"><span class="blog-row-date">2026年11月8日</span><a href="blog/2026-11-08_6690811.html">七五三のお祝いを英語で！千歳飴と記念写真の楽しみ方</a></li>
+        <li class="blog-row"><span class="blog-row-date">2026年11月7日</span><a href="blog/2026-11-07_6687324.html">入学まであと5ヶ月！年長さんの『小1の壁』は英語と体操で楽しく準備</a></li>
+        </ul>
+        </details>
+        <details class="blog-archive-month">
+        <summary>2026年6月<span class="blog-archive-count">6記事</span></summary>
+        <ul class="blog-archive-list">
+        <li class="blog-row"><span class="blog-row-date">2026年6月26日</span><a href="blog/2026-06-26_5995317.html">もうすぐ夏休み！学習遅れを取り戻すZoomで始める 英語の個別サポート</a></li>
+        <li class="blog-row"><span class="blog-row-date">2026年6月24日</span><a href="blog/2026-06-24_5995312.html">体幹が弱い子、増えています。英語ジムナスティックで楽しく解決！</a></li>
+        <li class="blog-row"><span class="blog-row-date">2026年6月19日</span><a href="blog/2026-06-19_5995308.html">「英語、話せるようになりたい」中学生・高校生のためのZoomレッスン</a></li>
+        <li class="blog-row"><span class="blog-row-date">2026年6月17日</span><a href="blog/2026-06-17_5995307.html">雨の日こそチャンス！おうちで体を動かしながら英語を学ぼう</a></li>
+        <li class="blog-row"><span class="blog-row-date">2026年6月12日</span><a href="blog/2026-06-12_5995279.html">偏差値65の壁を突破！Zoomで叶えた高校合格の秘密</a></li>
+        <li class="blog-row"><span class="blog-row-date">2026年6月10日</span><a href="blog/2026-06-10_5995277.html">夏が来る前に動こう！ご自宅でできる英語ジムナスティックって何？</a></li>
+        </ul>
+        </details>
+        <details class="blog-archive-month">
+        <summary>2026年4月<span class="blog-archive-count">1記事</span></summary>
+        <ul class="blog-archive-list">
+        <li class="blog-row"><span class="blog-row-date">2026年4月24日</span><a href="blog/2026-04-24_5812350.html">新学期がスタート！新しい生活や学びの準備は万全ですか？</a></li>
+        </ul>
+        </details>
+        <details class="blog-archive-month">
+        <summary>2026年1月<span class="blog-archive-count">9記事</span></summary>
+        <ul class="blog-archive-list">
+        <li class="blog-row"><span class="blog-row-date">2026年1月30日</span><a href="blog/2026-01-30_5238736.html">1月も終わり！2月に向けて目標の見直しをしよ</a></li>
+        <li class="blog-row"><span class="blog-row-date">2026年1月28日</span><a href="blog/2026-01-28_5238733.html">2月は逃げる！1月のうちに学習習慣を確立しよう</a></li>
+        <li class="blog-row"><span class="blog-row-date">2026年1月23日</span><a href="blog/2026-01-23_5238730.html">節分を英語で楽しもう！日本文化を英語で学ぶ意義</a></li>
+        <li class="blog-row"><span class="blog-row-date">2026年1月21日</span><a href="blog/2026-01-21_5238729.html">インフルエンザ流行中！欠席時の学習フォローもお任せ</a></li>
+        <li class="blog-row"><span class="blog-row-date">2026年1月16日</span><a href="blog/2026-01-16_5238725.html">3学期は短いからこそ集中！学年末に向けた学習計画</a></li>
+        <li class="blog-row"><span class="blog-row-date">2026年1月14日</span><a href="blog/2026-01-14_5238723.html">英検ジュニア・児童英検にチャレンジ！目標を持つ大切さ</a></li>
+        <li class="blog-row"><span class="blog-row-date">2026年1月9日</span><a href="blog/2026-01-09_5238722.html">寒さに負けない体づくり！冬こそ英語体操で免疫力UP</a></li>
+        <li class="blog-row"><span class="blog-row-date">2026年1月7日</span><a href="blog/2026-01-07_5238719.html">新学期スタート！冬休みモードからの切り替え術</a></li>
+        <li class="blog-row"><span class="blog-row-date">2026年1月1日</span><a href="blog/2026-01-01_5238713.html">明けましておめでとうございます！2026年も英語で成長しよう</a></li>
+        </ul>
+        </details>
+        <details class="blog-archive-month">
+        <summary>2025年12月<span class="blog-archive-count">9記事</span></summary>
+        <ul class="blog-archive-list">
+        <li class="blog-row"><span class="blog-row-date">2025年12月31日</span><a href="blog/2025-12-31_5131996.html">良いお年を！2025年の英語学習目標を立てよう</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年12月26日</span><a href="blog/2025-12-26_5131993.html">冬休み後半戦！だらけない生活リズムの保ち方</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年12月24日</span><a href="blog/2025-12-24_5131989.html">メリークリスマス！英語で素敵な思い出を作ろう</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年12月19日</span><a href="blog/2025-12-19_5131983.html">今年1年の成長を振り返ろう！英語学習の総まとめ</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年12月17日</span><a href="blog/2025-12-17_5131976.html">冬休み直前！宿題を年内に終わらせる計画術</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年12月12日</span><a href="blog/2025-12-12_5131974.html">年末年始の帰省時も安心！ベビーシッターで親孝行タイム</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年12月10日</span><a href="blog/2025-12-10_5131970.html">寒い冬でも元気いっぱい！室内英語体操で体力キープ</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年12月5日</span><a href="blog/2025-12-05_5131962.html">英語でメリークリスマス！本格クリスマスパーティーレッスン</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年12月3日</span><a href="blog/2025-12-03_5127484.html">冬休みカウントダウン開始！充実した休暇の過ごし方プラン</a></li>
+        </ul>
+        </details>
+        <details class="blog-archive-month">
+        <summary>2025年11月<span class="blog-archive-count">8記事</span></summary>
+        <ul class="blog-archive-list">
+        <li class="blog-row"><span class="blog-row-date">2025年11月28日</span><a href="blog/2025-11-28_5001227.html">クリスマスまであと1ヶ月！英語でクリスマス準備を始めよう</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年11月26日</span><a href="blog/2025-11-26_5001225.html">年末の忙しさ対策！ベビーシッターで保護者様の負担軽減</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年11月21日</span><a href="blog/2025-11-21_5001221.html">人見知りさんでも大丈夫！個別英語レッスンの安心感</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年11月19日</span><a href="blog/2025-11-19_5001215.html">冬休み前の学習習慣チェック！今から始める準備のススメ</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年11月14日</span><a href="blog/2025-11-14_5001210.html">インフルエンザ対策は運動から！免疫力を高める英語体操</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年11月12日</span><a href="blog/2025-11-12_5001200.html">感謝の気持ちを英語で伝えよう〜サンクスギビングレッスン〜</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年11月7日</span><a href="blog/2025-11-07_5001196.html">期末テスト直前！英語の苦手を克服する個別レッスン</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年11月5日</span><a href="blog/2025-11-05_5001190.html">寒くなる季節こそ室内運動！英語体操で元気な体づくり</a></li>
+        </ul>
+        </details>
+        <details class="blog-archive-month">
+        <summary>2025年10月<span class="blog-archive-count">8記事</span></summary>
+        <ul class="blog-archive-list">
+        <li class="blog-row"><span class="blog-row-date">2025年10月24日</span><a href="blog/2025-10-24_4846041.html">年末に向けて英語力チェック！来年の目標設定をしませんか？</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年10月22日</span><a href="blog/2025-10-22_4846031.html">寒暖差に負けない体づくり！英語体操で体温調節機能を向上</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年10月17日</span><a href="blog/2025-10-17_4846026.html">集中力が続かないお子様へ〜個別アプローチで解決しませんか？〜</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年10月15日</span><a href="blog/2025-10-15_4846019.html">風邪の季節到来！室内英語体操で免疫力アップ</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年10月10日</span><a href="blog/2025-10-10_4846011.html">中間テスト対策も訪問型で！個別指導の学習サポート</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年10月8日</span><a href="blog/2025-10-08_4846002.html">運動の秋こそ始めどき！英語体操で楽しく体力づくり</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年10月3日</span><a href="blog/2025-10-03_4845994.html">秋の夜長の過ごし方〜親子英語時間で絆を深めよう〜</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年10月1日</span><a href="blog/2025-10-01_4845989.html">ハロウィンを英語で楽しもう！自宅で本格英語イベント体験</a></li>
+        </ul>
+        </details>
+        <details class="blog-archive-month">
+        <summary>2025年9月<span class="blog-archive-count">8記事</span></summary>
+        <ul class="blog-archive-list">
+        <li class="blog-row"><span class="blog-row-date">2025年9月26日</span><a href="blog/2025-09-26_4764153.html">秋からの新習慣〜訪問型サービスで充実した放課後タイム〜</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年9月24日</span><a href="blog/2025-09-24_4764139.html">ゲーム時間を運動時間に！英語体操で健康的な習慣づくり</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年9月19日</span><a href="blog/2025-09-19_4764122.html">発達が気になるお子様への専門的サポート〜一人ひとりに寄り添って〜</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年9月17日</span><a href="blog/2025-09-17_4764113.html">運動会シーズンに備えよう！英語体操で体力づくり</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年9月12日</span><a href="blog/2025-09-12_4764098.html">秋の夜長に英語タイム〜夕方からの習い事で有効活用〜</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年9月10日</span><a href="blog/2025-09-10_4764086.html">雨の日こそチャンス！室内で英語体操タイム</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年9月5日</span><a href="blog/2025-09-05_4764080.html">新学期の生活リズム調整〜個別サポートで安心スタート〜</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年9月3日</span><a href="blog/2025-09-03_4764067.html">新学期スタート！運動不足解消は自宅の英語体操で解決</a></li>
+        </ul>
+        </details>
+        <details class="blog-archive-month">
+        <summary>2025年7月<span class="blog-archive-count">9記事</span></summary>
+        <ul class="blog-archive-list">
+        <li class="blog-row"><span class="blog-row-date">2025年7月30日</span><a href="blog/2025-07-30_4539418.html">体を動かしながら英語を学ぶ『英語ジムナスティック』の魅力</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年7月25日</span><a href="blog/2025-07-25_4539560.html">保護者様の声から学ぶ〜訪問型サービスを選んだ理由〜</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年7月23日</span><a href="blog/2025-07-23_4539415.html">忙しいママ・パパ必見！時短で叶える質の高い子育て</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年7月18日</span><a href="blog/2025-07-18_4539433.html">夏の終わりに向けて〜9月からの新学期準備を始めませんか？〜</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年7月16日</span><a href="blog/2025-07-16_4539413.html">集団生活に不安を感じるお子様へ〜個別指導で育む自信と社会性〜</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年7月11日</span><a href="blog/2025-07-11_4539426.html">自分のペースで学ぶ大切さ〜比較されない環境での成長〜</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年7月9日</span><a href="blog/2025-07-09_4539411.html">0歳から始める英語環境づくり〜自宅で育む国際感覚〜</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年7月4日</span><a href="blog/2025-07-04_4539421.html">急な外出や残業時も安心！柔軟対応のベビーシッターサービス</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年7月2日</span><a href="blog/2025-07-02_4539405.html">夏休みの準備はお済みですか？訪問型保育で安心の夏を過ごそう</a></li>
+        </ul>
+        </details>
+        <details class="blog-archive-month">
+        <summary>2025年6月<span class="blog-archive-count">8記事</span></summary>
+        <ul class="blog-archive-list">
+        <li class="blog-row"><span class="blog-row-date">2025年6月27日</span><a href="blog/2025-06-27_4432212.html">0歳6ヶ月からの“はじめての先生”に</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年6月25日</span><a href="blog/2025-06-25_4432052.html">兄弟・姉妹でもOK！一緒に学べる個別レッスン</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年6月21日</span><a href="blog/2025-06-21_4432211.html">“いつもの家”が最高の学び場に</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年6月18日</span><a href="blog/2025-06-18_4432024.html">不安があっても大丈夫</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年6月13日</span><a href="blog/2025-06-13_4432209.html">“運動が苦手”でも楽しく体を動かせる！</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年6月11日</span><a href="blog/2025-06-11_4432020.html">“英語で遊ぶ”が毎日の習慣に</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年6月6日</span><a href="blog/2025-06-06_4432084.html">お迎え後〜夕方の時間をもっと有意義に</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年6月4日</span><a href="blog/2025-06-04_4432019.html">“できた！”の瞬間が自信に変わるレッスン</a></li>
+        </ul>
+        </details>
+        <details class="blog-archive-month">
+        <summary>2025年5月<span class="blog-archive-count">5記事</span></summary>
+        <ul class="blog-archive-list">
+        <li class="blog-row"><span class="blog-row-date">2025年5月30日</span><a href="blog/2025-05-30_4317595.html">「英語が話せるようになる前に、大事にしたいこと」</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年5月28日</span><a href="blog/2025-05-28_4317587.html">「走ってジャンプ！体を動かしながら“英語脳”を育てよう」</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年5月21日</span><a href="blog/2025-05-21_4317576.html">「子どもが夢中に！ABA×英語のレッスンとは？」</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年5月14日</span><a href="blog/2025-05-14_4317561.html">「イヤイヤ期でも安心！0歳から始める“えいご時間”」</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年5月7日</span><a href="blog/2025-05-07_4317559.html">「えいごイヤ！が笑顔に変わる魔法のレッスン」</a></li>
+        </ul>
+        </details>
+        <details class="blog-archive-month">
+        <summary>2025年4月<span class="blog-archive-count">6記事</span></summary>
+        <ul class="blog-archive-list">
+        <li class="blog-row"><span class="blog-row-date">2025年4月30日</span><a href="blog/2025-04-30_4167384.html">ママ・パパもリフレッシュ！新年度を乗り切るための息抜き方法</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年4月23日</span><a href="blog/2025-04-23_4035925.html">親子の絆が深まる夜の習慣５つ</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年4月11日</span><a href="blog/2025-04-11_4167372.html">新年度こそ見直したい！家族みんなで心地よく過ごすためのルール作り</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年4月9日</span><a href="blog/2025-04-09_4035944.html">朝の支度がスムーズになる5つの習慣</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年4月4日</span><a href="blog/2025-04-04_4167357.html">バタバタ解消！新年度の朝をスムーズにするための時短テクニック3選</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年4月2日</span><a href="blog/2025-04-02_4035920.html">子育てが楽になる考え方</a></li>
+        </ul>
+        </details>
+        <details class="blog-archive-month">
+        <summary>2025年3月<span class="blog-archive-count">2記事</span></summary>
+        <ul class="blog-archive-list">
+        <li class="blog-row"><span class="blog-row-date">2025年3月7日</span><a href="blog/2025-03-07_4035951.html">イヤイヤ期の子どもに効く！魔法の言葉5選</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年3月5日</span><a href="blog/2025-03-05_4035914.html">子どもの不安との向き合い方：基礎編</a></li>
+        </ul>
+        </details>
+        <details class="blog-archive-month">
+        <summary>2025年1月<span class="blog-archive-count">6記事</span></summary>
+        <ul class="blog-archive-list">
+        <li class="blog-row"><span class="blog-row-date">2025年1月31日</span><a href="blog/2025-01-31_3884993.html">子どもの集中力を伸ばす簡単な方法</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年1月27日</span><a href="blog/2025-01-27_3884978.html">英語保育について英語で説明しています</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年1月27日</span><a href="blog/2025-01-27_3873591.html">子どもの感情を育む遊び５選</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年1月24日</span><a href="blog/2025-01-24_3873582.html">子どもの自己肯定感を育むコツ５つ</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年1月17日</span><a href="blog/2025-01-17_3840705.html">先回りしてやってあげる😊</a></li>
+        <li class="blog-row"><span class="blog-row-date">2025年1月15日</span><a href="blog/2025-01-15_3840533.html">第17回　お風呂で産後ケア♨️</a></li>
+        </ul>
+        </details>
+        <details class="blog-archive-month">
+        <summary>2024年12月<span class="blog-archive-count">5記事</span></summary>
+        <ul class="blog-archive-list">
+        <li class="blog-row"><span class="blog-row-date">2024年12月27日</span><a href="blog/2024-12-27_3768623.html">子育て中のお父さんお母さん 我が子の学習面が心配な方、いらっしゃると思います。</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年12月23日</span><a href="blog/2024-12-23_3758799.html">子どもが石を投げたとき 「なんで石投げたの！危ないでしょ！」 と言っていませんか</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年12月20日</span><a href="blog/2024-12-20_3758794.html">つまむ動作には 親指、人差し指、中指を使います🤏</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年12月6日</span><a href="blog/2024-12-06_3692218.html">ティッシュを引っ張り出したり、 コードや髪の毛を引っ張ったり、、、</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年12月2日</span><a href="blog/2024-12-02_3692207.html">子どもの将来を真剣に考えると いつの間にか厳しく向き合ってしまう💦</a></li>
+        </ul>
+        </details>
+        <details class="blog-archive-month">
+        <summary>2024年11月<span class="blog-archive-count">5記事</span></summary>
+        <ul class="blog-archive-list">
+        <li class="blog-row"><span class="blog-row-date">2024年11月22日</span><a href="blog/2024-11-22_3633005.html">反響が大きかった 良くない言葉への対応について その対策をまとめてみました😊</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年11月18日</span><a href="blog/2024-11-18_3632999.html">子どもとどうやって遊んだらいいか迷うお父さんお母さん</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年11月17日</span><a href="blog/2024-11-17_3632993.html">「してほしくないな〜」と思いながらも、怒りたくないし 子どものやりたいことも尊重</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年11月4日</span><a href="blog/2024-11-04_3583907.html">第二の脳って知っていますか？</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年11月2日</span><a href="blog/2024-11-02_3581192.html">「してほしくないな〜」と思いながらも</a></li>
+        </ul>
+        </details>
+        <details class="blog-archive-month">
+        <summary>2024年10月<span class="blog-archive-count">5記事</span></summary>
+        <ul class="blog-archive-list">
+        <li class="blog-row"><span class="blog-row-date">2024年10月25日</span><a href="blog/2024-10-25_3553051.html">よくない行動を繰り返したり、宿題をやらない</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年10月21日</span><a href="blog/2024-10-21_3529279.html">ぜったいにやめましょう。</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年10月11日</span><a href="blog/2024-10-11_3493984.html">保育園や幼稚園ではできても家ではできない？</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年10月7日</span><a href="blog/2024-10-07_3475050.html">子どもの食事についてのお悩み。 なぜ子どもが食事中に 食べ物で遊び出してしまうの</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年10月1日</span><a href="blog/2024-10-01_3454880.html">勉強や習い事に追われるお子様も</a></li>
+        </ul>
+        </details>
+        <details class="blog-archive-month">
+        <summary>2024年9月<span class="blog-archive-count">2記事</span></summary>
+        <ul class="blog-archive-list">
+        <li class="blog-row"><span class="blog-row-date">2024年9月26日</span><a href="blog/2024-09-26_3437945.html">スーパーや１００均などお子様とお買い物に行くと</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年9月25日</span><a href="blog/2024-09-25_3430161.html">早く自立してほしい。弱い子に育ってほしくない。</a></li>
+        </ul>
+        </details>
+        <details class="blog-archive-month">
+        <summary>2024年8月<span class="blog-archive-count">10記事</span></summary>
+        <ul class="blog-archive-list">
+        <li class="blog-row"><span class="blog-row-date">2024年8月30日</span><a href="blog/2024-08-30_3335414.html">皆さんそれぞれあると思いますが</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年8月26日</span><a href="blog/2024-08-26_3316315.html">子育て・家事を頑張りすぎて、自分の時間を我慢、、、</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年8月23日</span><a href="blog/2024-08-23_3308138.html">ありがとう➡︎助かったよ</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年8月19日</span><a href="blog/2024-08-19_3286927.html">子ども×ITのことでさまざまなことが</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年8月16日</span><a href="blog/2024-08-16_3279041.html">もう帰るよ➡︎長い針が１２になったら帰ろうね</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年8月12日</span><a href="blog/2024-08-12_3268079.html">〜クッキングのメリット〜</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年8月9日</span><a href="blog/2024-08-09_3261154.html">パリオリンピックが始まって</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年8月5日</span><a href="blog/2024-08-05_3242867.html">子どもが良くない行動をしたとき</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年8月3日</span><a href="blog/2024-08-03_3235537.html">ゆうゆう会館(@yu_yu_kaikan)にて</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年8月2日</span><a href="blog/2024-08-02_3234235.html">「お風呂で産後ケア」を8/1に開催しました🌿</a></li>
+        </ul>
+        </details>
+        <details class="blog-archive-month">
+        <summary>2024年7月<span class="blog-archive-count">9記事</span></summary>
+        <ul class="blog-archive-list">
+        <li class="blog-row"><span class="blog-row-date">2024年7月29日</span><a href="blog/2024-07-29_3214797.html">子どもとの関わりの中でよく見られる</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年7月26日</span><a href="blog/2024-07-26_3204640.html">「お風呂で産後ケア」を</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年7月22日</span><a href="blog/2024-07-22_3186345.html">7/21、ゆうゆう会館で託児サービスを</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年7月19日</span><a href="blog/2024-07-19_3177735.html">花火について気をつけたいポイントを紹介！🎆</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年7月15日</span><a href="blog/2024-07-15_3158977.html">就学前に大切にしたいポイントは</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年7月12日</span><a href="blog/2024-07-12_3152822.html">「お風呂で産後ケア」を7/11に開催しました🌿</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年7月8日</span><a href="blog/2024-07-08_3134915.html">連日続く猛暑にお父さんお母さん</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年7月5日</span><a href="blog/2024-07-05_3125933.html">乳児期、幼児期、就学前に分けて解説していく</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年7月1日</span><a href="blog/2024-07-01_3105224.html">周りの人ってどんな感じで</a></li>
+        </ul>
+        </details>
+        <details class="blog-archive-month">
+        <summary>2024年6月<span class="blog-archive-count">10記事</span></summary>
+        <ul class="blog-archive-list">
+        <li class="blog-row"><span class="blog-row-date">2024年6月28日</span><a href="blog/2024-06-28_3095927.html">乳児期、幼児期、就学前に分けて解説していく</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年6月24日</span><a href="blog/2024-06-24_3078028.html">お悩みの中で多いのが「おやつ」に関するもの。</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年6月21日</span><a href="blog/2024-06-21_3069136.html">前回に続き、子どもの</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年6月19日</span><a href="blog/2024-06-19_3059222.html">「お風呂で産後ケア」を6/19に開催しました🌿</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年6月17日</span><a href="blog/2024-06-17_3049328.html">6/16、ゆうゆう会館で託児サービスを</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年6月15日</span><a href="blog/2024-06-15_3041456.html">令和元年10月からスタートした</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年6月14日</span><a href="blog/2024-06-14_3040233.html">う◯ち！おし◯こ！</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年6月10日</span><a href="blog/2024-06-10_3020030.html">子どもの何気ない失礼な言葉</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年6月7日</span><a href="blog/2024-06-07_3011288.html">6/5、お風呂で産後ケアを開催しました🌿</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年6月3日</span><a href="blog/2024-06-03_2991915.html">もうすぐ暑くてじめっとした季節が</a></li>
+        </ul>
+        </details>
+        <details class="blog-archive-month">
+        <summary>2024年5月<span class="blog-archive-count">9記事</span></summary>
+        <ul class="blog-archive-list">
+        <li class="blog-row"><span class="blog-row-date">2024年5月31日</span><a href="blog/2024-05-31_2983097.html">落ち着きがない子どもの気持ちや</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年5月27日</span><a href="blog/2024-05-27_2963624.html">叱り方が分からない…</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年5月24日</span><a href="blog/2024-05-24_2954515.html">5/23、ゆうゆう会館で託児サービスを</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年5月20日</span><a href="blog/2024-05-20_2936030.html">子どもがよくない行動をした時</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年5月17日</span><a href="blog/2024-05-17_2927274.html">子どもがよくない行動をした時</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年5月13日</span><a href="blog/2024-05-13_2909364.html">公園にいくと必ずと言っていいほど目にする</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年5月10日</span><a href="blog/2024-05-10_2901277.html">「お風呂で産後ケア」を5/9に開催しました🌿</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年5月6日</span><a href="blog/2024-05-06_2882589.html">🇺🇸英語の動画や音楽は決して悪くはありません！</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年5月3日</span><a href="blog/2024-05-03_2877230.html">愛着不足かもしれない特徴3つ紹介します！</a></li>
+        </ul>
+        </details>
+        <details class="blog-archive-month">
+        <summary>2024年4月<span class="blog-archive-count">13記事</span></summary>
+        <ul class="blog-archive-list">
+        <li class="blog-row"><span class="blog-row-date">2024年4月29日</span><a href="blog/2024-04-29_2859988.html">保育園に勤めていた時</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年4月26日</span><a href="blog/2024-04-26_2853847.html">4月に入って「はじめまして！」が</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年4月22日</span><a href="blog/2024-04-22_2835375.html">せっかく子どものために作ったごはん🍽️</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年4月19日</span><a href="blog/2024-04-19_2826937.html">4/17、ゆうゆう会館で託児サービスを</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年4月17日</span><a href="blog/2024-04-17_2817240.html">スマホやタブレットで動画やゲーム</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年4月15日</span><a href="blog/2024-04-15_2807734.html">これ知ってますか？</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年4月12日</span><a href="blog/2024-04-12_2799762.html">「お風呂で産後ケア」を4/11に開催しました🌿</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年4月10日</span><a href="blog/2024-04-10_2791349.html">「お風呂にゆっくり入りたい」</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年4月8日</span><a href="blog/2024-04-08_2781524.html">頂きましたご質問</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年4月5日</span><a href="blog/2024-04-05_2772994.html">「お風呂で産後ケア」を4/4に開催しました🌿</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年4月3日</span><a href="blog/2024-04-03_2764418.html">よく頂くご質問！</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年4月2日</span><a href="blog/2024-04-02_2758992.html">天然温泉ゆうゆう会館様()と</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年4月1日</span><a href="blog/2024-04-01_2754226.html">よく頂くご質問です！</a></li>
+        </ul>
+        </details>
+        <details class="blog-archive-month">
+        <summary>2024年3月<span class="blog-archive-count">11記事</span></summary>
+        <ul class="blog-archive-list">
+        <li class="blog-row"><span class="blog-row-date">2024年3月29日</span><a href="blog/2024-03-29_2745848.html">たくさんの方に覚えて頂けますと嬉しいです！</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年3月25日</span><a href="blog/2024-03-25_2726387.html">たくさんの方に覚えて頂けますと嬉しいです！</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年3月22日</span><a href="blog/2024-03-22_2718739.html">子育てって日々試行錯誤ですよね🤔</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年3月17日</span><a href="blog/2024-03-17_2698033.html">ゆうゆう会館(@yu_yu_kaikan)にて</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年3月15日</span><a href="blog/2024-03-15_2694208.html">もうすぐ新年度を迎え、</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年3月12日</span><a href="blog/2024-03-12_2681920.html">日頃ご愛顧頂きありがとうございます☘️</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年3月11日</span><a href="blog/2024-03-11_2677711.html">子どもが自立するまでは</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年3月8日</span><a href="blog/2024-03-08_2669409.html">「おもちゃにも限りがあるし…」</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年3月4日</span><a href="blog/2024-03-04_2652410.html">子どもを預けるなら</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年3月3日</span><a href="blog/2024-03-03_2646007.html">天然温泉ゆうゆう会館様(@yu_yu_kaikan)と</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年3月1日</span><a href="blog/2024-03-01_2643415.html">なんでもやりたがる時期</a></li>
+        </ul>
+        </details>
+        <details class="blog-archive-month">
+        <summary>2024年2月<span class="blog-archive-count">7記事</span></summary>
+        <ul class="blog-archive-list">
+        <li class="blog-row"><span class="blog-row-date">2024年2月26日</span><a href="blog/2024-02-26_2624634.html">英語を習得する上で大事な耳と口</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年2月23日</span><a href="blog/2024-02-23_2616585.html">なかなか片付けをしてくれない…</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年2月16日</span><a href="blog/2024-02-16_2590801.html">無理なく！楽しく！が続けるコツ💡</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年2月12日</span><a href="blog/2024-02-12_2571532.html">ついに手づかみ食べスタート！</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年2月9日</span><a href="blog/2024-02-09_2565919.html">丈夫な身体に育ってほしいと思うばかり</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年2月5日</span><a href="blog/2024-02-05_2546496.html">しっかり食べてほしいという思いに反して</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年2月2日</span><a href="blog/2024-02-02_2538338.html">三重県四日市市にある天然温泉、ゆうゆう会館さん(@yu_yu_kaikan)と助</a></li>
+        </ul>
+        </details>
+        <details class="blog-archive-month">
+        <summary>2024年1月<span class="blog-archive-count">7記事</span></summary>
+        <ul class="blog-archive-list">
+        <li class="blog-row"><span class="blog-row-date">2024年1月29日</span><a href="blog/2024-01-29_2516957.html">欲しくなるのはよく相手を見ている証拠✨</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年1月26日</span><a href="blog/2024-01-26_2508599.html">こちらを基本にお子様の様子やレベルに合わせて無理なく英語を楽しんで頂きます⭐️</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年1月22日</span><a href="blog/2024-01-22_2487237.html">ただ遊ぶのも楽しいけど</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年1月19日</span><a href="blog/2024-01-19_2479057.html">やめなさい！待ちなさい！で</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年1月16日</span><a href="blog/2024-01-16_2459406.html">保育園では難しいこと、いっぱいあります。</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年1月9日</span><a href="blog/2024-01-09_2431660.html">デジタルツールに関して色々なことが言われていますが、皆様のご家庭ではいかがでしょ</a></li>
+        <li class="blog-row"><span class="blog-row-date">2024年1月5日</span><a href="blog/2024-01-05_2425745.html">新年早々、お子様の良くない行動にイライラして</a></li>
+        </ul>
+        </details>
+        <details class="blog-archive-month">
+        <summary>2023年12月<span class="blog-archive-count">6記事</span></summary>
+        <ul class="blog-archive-list">
+        <li class="blog-row"><span class="blog-row-date">2023年12月30日</span><a href="blog/2023-12-30_2417215.html">「この子こんな言葉も知ってるの！？」ってこと</a></li>
+        <li class="blog-row"><span class="blog-row-date">2023年12月26日</span><a href="blog/2023-12-26_2401129.html">毎日あの怒涛の悪魔な時間やってきますよね💦</a></li>
+        <li class="blog-row"><span class="blog-row-date">2023年12月26日</span><a href="blog/2023-12-26_2401128.html">やり方は人それぞれ。</a></li>
+        <li class="blog-row"><span class="blog-row-date">2023年12月26日</span><a href="blog/2023-12-26_2401127.html">もうすぐ予約スタートです♨️👶🏻✨</a></li>
+        <li class="blog-row"><span class="blog-row-date">2023年12月26日</span><a href="blog/2023-12-26_2401125.html">ぜひご活用下さい☘️😊</a></li>
+        <li class="blog-row"><span class="blog-row-date">2023年12月26日</span><a href="blog/2023-12-26_2401124.html">自分の子に英語学ばせたいけど…</a></li>
+        </ul>
+        </details>
+        <details class="blog-archive-month">
+        <summary>2023年11月<span class="blog-archive-count">4記事</span></summary>
+        <ul class="blog-archive-list">
+        <li class="blog-row"><span class="blog-row-date">2023年11月9日</span><a href="blog/2023-11-09_2208471.html">信頼できるベビーシッターに、どうぞおまかせください</a></li>
+        <li class="blog-row"><span class="blog-row-date">2023年11月8日</span><a href="blog/2023-11-08_2208470.html">お子様のためのカスタマイズされた英語教育</a></li>
+        <li class="blog-row"><span class="blog-row-date">2023年11月7日</span><a href="blog/2023-11-07_2208469.html">子育てのコツとパパへのアドバイス</a></li>
+        <li class="blog-row"><span class="blog-row-date">2023年11月6日</span><a href="blog/2023-11-06_2208468.html">個別養育のメリットと実践方法（食事）</a></li>
+        </ul>
+        </details>
+    </div>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+    <footer class="footer" role="contentinfo">
+      <div class="container">
+        <div class="footer-inner">
+          <div class="footer-logo">
+            <img src="images/logo.png" alt="For Two" class="footer-logo-img"
+                 onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+            <span class="footer-logo-text" style="display:none">For <span>Two</span></span>
+          </div>
+          <p class="footer-tagline">お子様と保護者様に素敵な時間を提供する</p>
+          <p class="footer-location">📍 〒510-8106 三重県三重郡朝日町白梅の丘東1−2−11 コローネ3 102</p>
+          <nav class="footer-nav" aria-label="フッターナビゲーション">
+            <a href="index.html#about">私たちについて</a>
+            <a href="index.html#services">サービス</a>
+            <a href="index.html#daily">デイリープログラム</a>
+            <a href="index.html#staff">スタッフ</a>
+            <a href="index.html#faq">よくある質問</a>
+            <a href="blog.html">ブログ</a>
+            <a href="https://lin.ee/XgWCveZ" target="_blank" rel="noopener noreferrer">LINE相談</a>
+          </nav>
+          <div class="footer-legal">
+            <p class="footer-legal-title">
+              <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" style="width:14px;height:14px;display:inline-block;vertical-align:middle;margin-right:4px;"><path d="M8 1l1.8 5.4H15l-4.6 3.3 1.8 5.3L8 12l-4.2 3 1.8-5.3L1 6.4h5.2L8 1z"/></svg>
+              三重県知事届出済｜認可外保育施設（令和5年8月1日〜）
+            </p>
+            <p class="footer-legal-desc">当施設は児童福祉法第35条の認可を受けていない保育施設（認可外保育施設）として、同法第59条の2に基づき都道府県への設置届出を義務付けられた施設です。設置届出先：三重県子ども・福祉部子どもの育ち支援課（TEL: 059-224-2268）</p>
+            <a href="掲示様式_ForTwo____2_.pdf" target="_blank" rel="noopener noreferrer" class="footer-pdf-link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="width:15px;height:15px;flex-shrink:0"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+              施設情報 掲示様式（PDF）を見る
+            </a>
+          </div>
+        </div>
+        <p class="footer-copy">© 2025 For Two. All rights reserved.</p>
+      </div>
+    </footer>
+  
+    <!-- LINE Fixed Button (Mobile) -->
+    <a href="https://lin.ee/XgWCveZ" target="_blank" rel="noopener noreferrer" class="line-fab" aria-label="LINEで相談する">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.16 2 11.28c0 4.56 3.66 8.37 8.6 9.11.34.07.79.22.91.5.1.26.07.67.03.93l-.15.88c-.04.26-.2 1.02.89.56C14.31 22.1 20 18.13 20 11.28 20 6.16 15.52 2 12 2zm-3.3 8h-1.4a.4.4 0 0 0-.4.4v3.2a.4.4 0 0 0 .4.4h1.4a.4.4 0 0 0 0-.8H8.7v-.7h.85a.4.4 0 0 0 0-.8H8.7v-.7h1.3a.4.4 0 0 0 0-.8zm1.5 0a.4.4 0 0 0-.4.4v3.2a.4.4 0 0 0 .8 0v-3.2a.4.4 0 0 0-.4-.4zm3.6 0a.4.4 0 0 0-.4.4v2l-1.44-2.2a.4.4 0 0 0-.76.2v3.2a.4.4 0 0 0 .8 0v-2l1.44 2.2a.4.4 0 0 0 .76-.2v-3.2a.4.4 0 0 0-.4-.4zm2.9 0h-1.8a.4.4 0 0 0-.4.4v3.2a.4.4 0 0 0 .4.4h1.8a.4.4 0 0 0 0-.8h-1.4v-.7h.9a.4.4 0 0 0 0-.8h-.9v-.7h1.4a.4.4 0 0 0 0-.8z"/></svg>
+      <span>LINEで相談</span>
+    </a>
+  
+    <script src="script.js"></script>
+</body>
+</html>
